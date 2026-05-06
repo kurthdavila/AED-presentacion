@@ -1,0 +1,3 @@
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\table_calc.dir/objects.a
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\table_calc.dir/objects.a @CMakeFiles\table_calc.dir\objects1.rsp
+C:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\table_calc.dir/objects.a -Wl,--no-whole-archive -o table_calc.exe -Wl,--out-implib,libtable_calc.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\table_calc.dir\linkLibs.rsp
